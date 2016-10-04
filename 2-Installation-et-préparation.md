@@ -45,4 +45,3 @@ Penser à bien lancer votre serveur pour voir le résultat dans votre navigateur
 Vous êtes à présent prêt pour démarrer 💃
 
 
-> Merci à Justin Baroux, ancien apprenant Simplon Boulogne S/mer pour ce workshop.
