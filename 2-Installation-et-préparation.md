@@ -34,7 +34,7 @@ Nous allons modifier notre fichier parameters.yml pour y indiquer vos identifian
 Les données existent déjà dans le projet, elles sont stockés dans `'src/DataFixtures/ORM/LoadSimplon.php'`. Grâce à la commande suivante nous allons utiliser fixtures pour insérer ces données.
 
 `php bin/console doctrine:fixtures:load`
-
+![](http://i.imgur.com/z86VoBM.png)
 
 ## Comment le lancer le serveur Symfony ?
 
