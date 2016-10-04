@@ -104,7 +104,7 @@ Et un exemple d'intégration de ce macro dans une autre vue Twig
 
 Voici un petit screen des vues que vous devez normalement avoir dans votre projet
 
-web
+![](http://i.imgur.com/2RpW44S.png)
 
 Bravo, vous avez à présent manipuler les principales fonctionnalités du moteur de template Twig! Vous pouvez être fier de vous :)
 
